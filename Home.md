@@ -1,0 +1,1 @@
+![](/Users/michael/Desktop/working directory/chart-all_time_monthly.png)
